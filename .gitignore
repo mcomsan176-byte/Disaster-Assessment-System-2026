@@ -1,0 +1,23 @@
+# โฟลเดอร์สำรองเวอร์ชันเก่า (ห้ามอัปโหลดขึ้น GitHub)
+New folder/
+*.bak
+*.old
+*.tmp
+
+# ไฟล์ข้อมูลลับ / คีย์เชื่อมต่อ / clasp credentials
+.clasp.json
+.clasprc.json
+.env
+.env.*
+credentials.json
+*.secret
+*.key
+
+# ไฟล์ระบบปฏิบัติการและเครื่องมือพัฒนา
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+node_modules/
+.vscode/
+.idea/
